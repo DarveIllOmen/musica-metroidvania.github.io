@@ -207,6 +207,7 @@ video
     color: var(--text-color-bright);
     font-size: 1.4rem;
     margin: 5px 10px;
+    
 }
 .headerButtons a:hover{
     color: var(--text-highlight-color-light);
